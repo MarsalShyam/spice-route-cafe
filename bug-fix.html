@@ -1,50 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <title>Spice Route Café</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A practice page for fixing CSS bugs.">
+  <title>Bug fix | Spice Route Café</title>
+  <link rel="stylesheet" href="css/bug-fix.css">
 </head>
-
 <body>
   <header>
-    <h1>Spice Route Café</h1>
+    <p><strong>Spice Route Café</strong></p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
   </header>
-
   <main>
-    <p><strong>Welcome!</strong></p>
-    <p>Fresh chai, hot snacks and <strong>free Wi-Fi</strong></p>
-    <img src="images/cafe-front.jpeg" alt="A image of front-cafe">
-    <h2>Our favourites</h2>
-    <ul>
-      <li>Masala chai</li>
-      <li>Samosa</li>
-    </ul>
-
-    <a href="menu.html">See the full menu</a>
-    <a href="https://www.instagram.com/" rel="noopener noreferrer" target="_blank">Follow us on Instagram</a>
-    <table>
-      <caption>Opening hours</caption>
-      <tr>
-        <th scope="col">Day</th>
-        <th scope="col">Time</th>
-      </tr>
-      <tr>
-        <td>Mon–Fri</td>
-        <td>7 AM – 10 PM</td>
-      </tr>
-      <tr>
-        <td>Sat–Sun</td>
-        <td>8 AM – 11 PM</td>
-      </tr>
-    </table>
-    <form>
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email">
-      <button type="submit">Subscribe</button>
-    </form>
+    <h1>Welcome to Spice Route Café</h1>
+    <p>Fresh chai, hot snacks, happy people.</p>
+    <img src="images/cafe-front.jpeg" alt="The front of Spice Route Café with its green door" width="600">
+    <h2>Our food</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/masala-chai.jpeg" alt="A glass of masala chai with steam rising">
+        <figcaption>Masala chai</figcaption>
+      </figure>
+      <figure>
+        <img src="images/samosas.jpeg" alt="Two golden samosas with green and red chutney">
+        <figcaption>Samosas</figcaption>
+      </figure>
+      <figure>
+        <img src="images/filter-coffee.jpeg" alt="Filter coffee in a steel tumbler and dabara">
+        <figcaption>Filter coffee</figcaption>
+      </figure>
+    </div>
+    <p><button type="button">Book a table RAM</button></p>
   </main>
-
+  <footer>
+    <p>Spice Route Café · 12 Lake View Road, Bengaluru 560001</p>
+  </footer>
 </body>
-
 </html>

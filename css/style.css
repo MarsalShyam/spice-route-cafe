@@ -221,3 +221,77 @@ figcaption {
   font-size: 0.95rem;
   padding-top: 8px;
 }
+
+/* 16. Booking form */
+form {
+
+  max-width: 560px;
+}
+
+form p {
+  margin: 0 0 16px;
+}
+
+label {
+
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+input,
+select,
+textarea {
+
+  width:100%;
+  padding: 10px 12px;
+  border: 1px solid #C9B9A3;
+  border-radius: 10px;
+  font:inherit;
+  background-color: #fff;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+ 
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  
+  width:auto;
+  accent-color: var(--brand);
+}
+
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+  
+  display: inline;
+  font-weight: 400;
+}
+
+fieldset {
+  border: 1px solid #C9B9A3;
+  border-radius: 12px;
+  margin: 0 0 16px;
+}
+
+button {
+  
+  background-color: var(--accent);
+  color:#fff;
+  border: 0;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+ 
+  background-color: var(--brand);
+}
